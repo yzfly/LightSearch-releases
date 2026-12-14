@@ -37,7 +37,36 @@ npm install -g https://github.com/yzfly/LightSearch-releases/releases/download/v
 sudo apt install ./lightsearch_0.1.0_$(dpkg --print-architecture).deb
 ```
 
-**Python / uv**　在下载页选择与操作系统和 CPU 匹配的 wheel，在只含该 wheel 的目录中执行 `uv tool install ./lightsearch-*.whl`，或在虚拟环境中使用 `python -m pip install ./lightsearch-*.whl`。PowerShell 请用完整文件名替换通配符。
+**Python / uv**　从公开 Release 选择适合当前系统的 wheel。以下命令任选一个，pip 建议在虚拟环境中使用。
+
+```sh
+uv tool install --no-index --find-links https://github.com/yzfly/LightSearch-releases/releases/expanded_assets/v0.1.0 lightsearch
+python -m pip install --no-index --find-links https://github.com/yzfly/LightSearch-releases/releases/expanded_assets/v0.1.0 lightsearch
+```
+
+npm、uv 和 pip 命令均直接从 GitHub 下载二进制包。当前没有发布到 npmjs、PyPI 或 crates.io。
+
+**Homebrew**　[二进制公式](https://github.com/yzfly/homebrew-tap/blob/main/Formula/lightsearch.rb)支持 macOS 和 Linux。若 Homebrew 提示本机 Command Line Tools 过旧，请使用上方安装脚本。
+
+```sh
+brew install yzfly/tap/lightsearch
+```
+
+**Windows Scoop**　已安装 Scoop 时也可以使用以下命令。
+
+```powershell
+scoop bucket add lightsearch https://github.com/yzfly/LightSearch-releases
+scoop install lightsearch/lightsearch
+```
+
+**Docker**　[下载 amd64 镜像](https://github.com/yzfly/LightSearch-releases/releases/download/v0.1.0/lightsearch-0.1.0-docker-amd64.tar.gz) 或 [arm64 镜像](https://github.com/yzfly/LightSearch-releases/releases/download/v0.1.0/lightsearch-0.1.0-docker-arm64.tar.gz)，再导入 Docker。以下示例使用 amd64，ARM64 机器将两处 amd64 改为 arm64。
+
+```sh
+docker load -i lightsearch-0.1.0-docker-amd64.tar.gz
+docker run --rm lightsearch:0.1.0-amd64 'Rust programming' --limit 3
+```
+
+手动安装前可在下载页核对 SHA-256。Docker 镜像使用 `DOCKER-SHA256SUMS`，其他安装包使用 `SHA256SUMS`。
 
 **Linux x64 WebView 版**　标准版使用纯 HTTP。需要 JavaScript 渲染时，安装 GTK 3、WebKitGTK 4.1 和图形环境或 Xvfb、xauth，然后执行以下命令。
 
