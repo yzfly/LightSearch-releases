@@ -1,0 +1,81 @@
+环境,策略,问题,返回引擎,返回数,端到端毫秒,首次命中摘要排名
+上海,WebView 必应直搜,who created Rust programming language,,0,923,
+上海,WebView 必应直搜,番茄炒蛋的做法,,0,373,
+上海,WebView 必应直搜,轻阅 LightRead yzfly,,0,390,
+上海,WebView 必应直搜,Who invented the World Wide Web,,0,438,
+上海,WebView 必应直搜,Python 编程语言创始人,bing,3,440,1
+上海,WebView 必应直搜,what is the capital of Japan,,0,450,
+上海,WebView 必应直搜,水的化学式,bing,5,433,1
+上海,WebView 必应直搜,Linux kernel creator,,0,368,
+上海,WebView 必应直搜,SQLite database file header first 16 bytes,,0,453,
+上海,WebView 必应直搜,法国首都叫什么,bing,1,379,1
+上海,WebView 必应直搜,who wrote Pride and Prejudice,bing,5,358,1
+上海,WebView 必应直搜,李白 静夜思 第一行,,0,453,
+上海,WebView 必应直搜,HTTP 418 status code meaning,,0,365,
+上海,WebView 必应直搜,元素周期表 金的化学符号,bing,5,445,
+上海,WebView 必应直搜,largest moon of Saturn,,0,373,
+上海,WebView 必应直搜,北宋活字印刷术 发明人,,0,377,
+上海,WebView 自动,who created Rust programming language,toutiao,3,1456,2
+上海,WebView 自动,番茄炒蛋的做法,360,3,2408,
+上海,WebView 自动,轻阅 LightRead yzfly,toutiao,2,1051,1
+上海,WebView 自动,Who invented the World Wide Web,toutiao,5,1126,3
+上海,WebView 自动,Python 编程语言创始人,toutiao,5,971,1
+上海,WebView 自动,what is the capital of Japan,toutiao,5,905,1
+上海,WebView 自动,水的化学式,bing,5,446,1
+上海,WebView 自动,Linux kernel creator,toutiao,4,1118,
+上海,WebView 自动,SQLite database file header first 16 bytes,toutiao,2,837,2
+上海,WebView 自动,法国首都叫什么,360,4,2355,1
+上海,WebView 自动,who wrote Pride and Prejudice,bing,5,376,1
+上海,WebView 自动,李白 静夜思 第一行,toutiao,5,936,1
+上海,WebView 自动,HTTP 418 status code meaning,toutiao,3,912,2
+上海,WebView 自动,元素周期表 金的化学符号,bing,5,423,
+上海,WebView 自动,largest moon of Saturn,toutiao,1,1504,1
+上海,WebView 自动,北宋活字印刷术 发明人,toutiao,5,1260,1
+上海,纯 HTTP 自动,who created Rust programming language,toutiao,3,1045,2
+上海,纯 HTTP 自动,番茄炒蛋的做法,toutiao,2,1359,1
+上海,纯 HTTP 自动,轻阅 LightRead yzfly,toutiao,2,827,1
+上海,纯 HTTP 自动,Who invented the World Wide Web,toutiao,5,816,3
+上海,纯 HTTP 自动,Python 编程语言创始人,toutiao,5,843,1
+上海,纯 HTTP 自动,what is the capital of Japan,toutiao,5,793,1
+上海,纯 HTTP 自动,水的化学式,bing,5,238,1
+上海,纯 HTTP 自动,Linux kernel creator,toutiao,4,808,
+上海,纯 HTTP 自动,SQLite database file header first 16 bytes,toutiao,2,674,2
+上海,纯 HTTP 自动,法国首都叫什么,360,4,1064,1
+上海,纯 HTTP 自动,who wrote Pride and Prejudice,bing,5,233,1
+上海,纯 HTTP 自动,李白 静夜思 第一行,toutiao,5,814,1
+上海,纯 HTTP 自动,HTTP 418 status code meaning,toutiao,3,723,2
+上海,纯 HTTP 自动,元素周期表 金的化学符号,bing,5,241,
+上海,纯 HTTP 自动,largest moon of Saturn,toutiao,1,1303,1
+上海,纯 HTTP 自动,北宋活字印刷术 发明人,toutiao,5,1057,1
+T9,WebView 必应直搜,who created Rust programming language,bing,5,1749,1
+T9,WebView 必应直搜,番茄炒蛋的做法,bing,5,982,3
+T9,WebView 必应直搜,轻阅 LightRead yzfly,bing,5,838,1
+T9,WebView 必应直搜,Who invented the World Wide Web,bing,5,1610,1
+T9,WebView 必应直搜,Python 编程语言创始人,bing,5,939,1
+T9,WebView 必应直搜,what is the capital of Japan,bing,5,1092,1
+T9,WebView 必应直搜,水的化学式,bing,5,1529,1
+T9,WebView 必应直搜,Linux kernel creator,bing,5,1550,1
+T9,WebView 必应直搜,SQLite database file header first 16 bytes,bing,5,1179,1
+T9,WebView 必应直搜,法国首都叫什么,bing,5,1722,1
+T9,WebView 必应直搜,who wrote Pride and Prejudice,bing,5,1818,1
+T9,WebView 必应直搜,李白 静夜思 第一行,bing,5,1166,1
+T9,WebView 必应直搜,HTTP 418 status code meaning,bing,5,963,1
+T9,WebView 必应直搜,元素周期表 金的化学符号,bing,5,1624,1
+T9,WebView 必应直搜,largest moon of Saturn,bing,5,1953,1
+T9,WebView 必应直搜,北宋活字印刷术 发明人,bing,5,1063,2
+T9,WebView 自动,who created Rust programming language,bing,5,1710,1
+T9,WebView 自动,番茄炒蛋的做法,bing,5,985,
+T9,WebView 自动,轻阅 LightRead yzfly,bing,5,899,1
+T9,WebView 自动,Who invented the World Wide Web,bing,5,1117,1
+T9,WebView 自动,Python 编程语言创始人,bing,3,927,1
+T9,WebView 自动,what is the capital of Japan,bing,5,872,1
+T9,WebView 自动,水的化学式,bing,5,1632,1
+T9,WebView 自动,Linux kernel creator,bing,5,1423,1
+T9,WebView 自动,SQLite database file header first 16 bytes,bing,5,938,2
+T9,WebView 自动,法国首都叫什么,bing,5,1083,1
+T9,WebView 自动,who wrote Pride and Prejudice,bing,5,1380,1
+T9,WebView 自动,李白 静夜思 第一行,bing,5,1064,1
+T9,WebView 自动,HTTP 418 status code meaning,bing,5,883,1
+T9,WebView 自动,元素周期表 金的化学符号,bing,5,1502,1
+T9,WebView 自动,largest moon of Saturn,bing,5,1874,1
+T9,WebView 自动,北宋活字印刷术 发明人,bing,5,1095,2
