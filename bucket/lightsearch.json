@@ -1,0 +1,14 @@
+{
+    "version": "0.1.0",
+    "description": "Web search CLI with HTTP and MCP interfaces",
+    "homepage": "https://github.com/yzfly/LightSearch-releases",
+    "license": "Proprietary",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/yzfly/LightSearch-releases/releases/download/v0.1.0/lightsearch-0.1.0-win32-x64.zip",
+            "hash": "78491f7e8edb6ac92454206c567ca9af6b9a94e33329ab5039af9c673080c4cc"
+        }
+    },
+    "bin": "lightsearch.exe",
+    "checkver": "github"
+}
